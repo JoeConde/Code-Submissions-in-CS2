@@ -10,12 +10,12 @@ This program converts an x number of kilometers into miles. This program can be 
 4. Check the indicated output of the program
 
 ## Sample Input/Output
-Enter distance in kilometers: 10/n
-Distance in Miles: 6.21371/n
-Do you want to convert another value: (Yes / No)/n
+Enter distance in kilometers: 10<br>
+Distance in Miles: 6.21371<br>
+Do you want to convert another value: (Yes / No)<br>
 (If Yes)
 Enter distance in kilometers: 20
-Distance in Miles: 6.21371/n
+Distance in Miles: 6.21371<br>
 (If No)
 Program Ended.
 
