@@ -20,5 +20,5 @@ Distance in Miles: 6.21371<br>
 Program Ended.
 
 ## Author
-Name: Conde, Jedidiah Emmanuel O. Conde
+Name: Conde, Jedidiah Emmanuel O. Conde<br>
 Grade and Section: 8 - Rosal
