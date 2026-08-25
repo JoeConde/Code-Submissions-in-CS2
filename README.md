@@ -4,7 +4,7 @@
 This program converts an x number of kilometers into miles. This program can be ran up to two times based on the users preference.
 
 ## How to Run
-1. Open the file in an IDE with python as the chosen language (VS Code, IDLE, or Any Online/Offline Python Compiler
+1. Open the file (Cs2.py) in an IDE with python as the chosen language (VS Code, IDLE, or Any Online/Offline Python Compiler
 2. Run the program
 3. Enter the value asked (Distance in Kilometers)
 4. Check the indicated output of the program
